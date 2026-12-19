@@ -2,7 +2,7 @@
 
 Repositorio: [neurogabo/jev-arena](https://github.com/neurogabo/jev-arena). Público. Rama predeterminada: `main`.
 
-**Revisión del 2026-12-18 06:03:38, America/Mexico_City: no hubo actualizaciones**. Cobertura **completa** del intervalo desde 2026-12-17 06:00:56 America/Mexico_City. Se conserva el último resumen sustantivo y sus pendientes. La publicación anterior, que solo modificó updates.md, se excluye como novedad.
+**Revisión del 2026-12-19 06:00:53, America/Mexico_City: no hubo actualizaciones**. Cobertura **completa** del intervalo desde 2026-12-18 06:03:38 America/Mexico_City. Se conserva el último resumen sustantivo y sus pendientes. La publicación anterior, que solo modificó updates.md, se excluye como novedad.
 
 ## Estado actual y punto para retomar
 
@@ -53,7 +53,7 @@ Las afirmaciones de validación, despliegue o actividad externa conservan el alc
 
 | Rama | Commit auditado |
 | --- | --- |
-| `main` (predeterminada) | [5b6b366489](https://github.com/neurogabo/jev-arena/tree/5b6b3664898b96bbf6ae851bd6252925ee154578) |
+| `main` (predeterminada) | [a74b748875](https://github.com/neurogabo/jev-arena/tree/a74b7488753caa5f9e0c009e501e1ff43d989e3b) |
 
 El commit anterior del informe se incluye como referencia observada, pero no cambia la fecha del último cambio sustantivo. Los resúmenes de ramas conservan su distinción entre trabajo integrado y pendiente.
 
@@ -64,19 +64,19 @@ El commit anterior del informe se incluye como referencia observada, pero no cam
   "schema": "neurogabo-updates/v1",
   "owner": "neurogabo",
   "repo": "jev-arena",
-  "reviewed_at": "2026-12-18T12:03:38.399Z",
+  "reviewed_at": "2026-12-19T12:00:53.117Z",
   "timezone": "America/Mexico_City",
   "coverage": "completa",
   "initial": false,
-  "last_complete_review_at": "2026-12-18T12:03:38.399Z",
+  "last_complete_review_at": "2026-12-19T12:00:53.117Z",
   "last_complete_refs": {
-    "main": "5b6b3664898b96bbf6ae851bd6252925ee154578"
+    "main": "a74b7488753caa5f9e0c009e501e1ff43d989e3b"
   },
   "observed_refs": {
-    "main": "5b6b3664898b96bbf6ae851bd6252925ee154578"
+    "main": "a74b7488753caa5f9e0c009e501e1ff43d989e3b"
   },
   "default_branch": "main",
-  "audited_default_sha": "5b6b3664898b96bbf6ae851bd6252925ee154578",
+  "audited_default_sha": "a74b7488753caa5f9e0c009e501e1ff43d989e3b",
   "last_substantive_commit": "1809eb35566993a33c0b6aedbb0f203b25a7ce18",
   "last_substantive_commit_at": "2026-09-24T02:32:03Z",
   "events": {
@@ -101,9 +101,9 @@ El commit anterior del informe se incluye como referencia observada, pero no cam
     ]
   },
   "ignore_report_only_commits": true,
-  "interval_from": "2026-12-17T12:00:56.406Z",
+  "interval_from": "2026-12-18T12:03:38.399Z",
   "report_only_commits_excluded": [
-    "5b6b3664898b96bbf6ae851bd6252925ee154578"
+    "a74b7488753caa5f9e0c009e501e1ff43d989e3b"
   ]
 }
 -->
